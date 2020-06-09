@@ -1,3 +1,3 @@
 This is targeting the folks at Major League Hackers. It is mostly put here to avoid distractions as Robert made this Github project specifically to target features to be developed for our next software release as a catch-all project. I'd previously started some hacks at describing the [gamification of Beagle development](https://github.com/beagleboard/image-builder/wiki/The-game-of-Beagle) to try to on-board people, but we'll start a bit clean-and-fresh here as that one never got and feedback. We have a fair bit more experience on-boarding through https://beagleboard.org/gsoc.
 
-Anyway, good first issues will be recorded on this Github project.
+Anyway, good first issues will be recorded on this Github project with the tag [good first issue](https://github.com/beagleboard/Latest-Images/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
